@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career ROI AI PRO</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- 🚀 BOTPRESS EMEDDED SCRIPT (SAĞ ALT KÖŞEDEKİ CHAT BALONUNU AKTİF EDER) -->
+<script src="https://cdn.botpress.cloud/webchat/v2.2/shareable.html"></script>
+<script src="https://files.bpcontent.cloud/2026/05/31/12/20260531125951-FM8NDTAA.json"></script>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#07111f;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+width:600px;
+height:600px;
+background:rgba(46,196,182,0.15);
+filter:blur(120px);
+top:-200px;
+right:-200px;
+z-index:-1;
+}
+
+nav{
+position:fixed;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(7,17,31,0.7);
+backdrop-filter:blur(18px);
+border-bottom:1px solid rgba(255,255,255,0.08);
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:800;
+color:#2EC4B6;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-size:15px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#2EC4B6;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:140px 8% 100px;
+gap:80px;
+}
+
+.hero-text{
+flex:1;
+}
+
+.badge{
+display:inline-block;
+padding:10px 18px;
+border-radius:50px;
+background:rgba(255,255,255,0.06);
+border:1px solid rgba(255,255,255,0.1);
+margin-bottom:25px;
+font-size:14px;
+}
+
+.hero h1{
+font-size:72px;
+line-height:1.05;
+font-weight:900;
+margin-bottom:25px;
+}
+
+.hero h1 span{
+color:#2EC4B6;
+}
+
+.hero p{
+font-size:19px;
+line-height:1.8;
+color:#b6c2d0;
+max-width:700px;
+margin-bottom:40px;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.primary-btn{
+background:#2EC4B6;
+color:black;
+padding:18px 34px;
+border:none;
+border-radius:18px;
+font-weight:700;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+.primary-btn:hover{
+transform:translateY(-4px);
+}
+
+.secondary-btn{
+background:transparent;
+border:1px solid rgba(255,255,255,0.15);
+color:white;
+padding:18px 34px;
+border-radius:18px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.secondary-btn:hover{
+background:rgba(255,255,255,0.06);
+}
+
+.dashboard{
+flex:1;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+padding:35px;
+border-radius:30px;
+backdrop-filter:blur(18px);
+box-shadow:0 30px 60px rgba(0,0,0,0.4);
+}
+
+.dashboard-top{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:30px;
+}
+
+.live{
+background:rgba(0,255,140,0.15);
+color:#7dffbc;
+padding:8px 14px;
+border-radius:40px;
+font-size:12px;
+}
+
+.metric{
+background:#0c1d33;
+padding:25px;
+border-radius:22px;
+margin-bottom:20px;
+}
+
+.metric h3{
+font-size:14px;
+color:#9eb1c7;
+margin-bottom:12px;
+}
+
+.metric-value{
+font-size:42px;
+font-weight:800;
+color:#2EC4B6;
+}
+
+.progress{
+width:100%;
+height:12px;
+background:rgba(255,255,255,0.08);
+border-radius:20px;
+overflow:hidden;
+margin-top:15px;
+}
+
+.progress-fill{
+width:78%;
+height:100%;
+background:#2EC4B6;
+}
+
+section{
+padding:120px 8%;
+}
+
+.section-title{
+font-size:54px;
+font-weight:900;
+text-align:center;
+margin-bottom:25px;
+}
+
+.section-text{
+text-align:center;
+max-width:850px;
+margin:auto;
+color:#aab8c9;
+line-height:1.8;
+font-size:18px;
+margin-bottom:70px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.feature-card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+padding:35px;
+border-radius:28px;
+transition:0.4s;
+}
+
+.feature-card:hover{
+transform:translateY(-10px);
+border-color:#2EC4B6;
+}
+
+.feature-card h3{
+font-size:24px;
+margin-bottom:16px;
+}
+
+.feature-card p{
+color:#aab8c9;
+line-height:1.7;
+}
+
+.calculator-section{
+background:#091525;
+}
+
+.calculator{
+max-width:700px;
+margin:auto;
+background:rgba(255,255,255,0.05);
+padding:40px;
+border-radius:30px;
+border:1px solid rgba(255,255,255,0.08);
+}
+
+.calculator input,
+.calculator select{
+width:100%;
+padding:18px;
+margin-top:8px;
+margin-bottom:24px;
+background:#0d1b2f;
+border:1px solid rgba(255,255,255,0.08);
+border-radius:16px;
+color:white;
+font-size:15px;
+}
+
+.calculator label{
+color:#9eb1c7;
+}
+
+.result-box{
+margin-top:35px;
+padding:30px;
+background:#0d1b2f;
+border-radius:22px;
+display:none;
+}
+
+.result-box h3{
+font-size:30px;
+margin-bottom:18px;
+color:#2EC4B6;
+}
+
+.result-box p{
+margin-bottom:12px;
+color:#c4d0dc;
+line-height:1.7;
+}
+
+.chatbot-section{
+background:#091525;
+}
+
+/* SAYFA İÇİ GÖMÜLÜ CHAT PANALİ STİLLERİ */
+.botpress-container {
+max-width: 950px;
+margin: auto;
+background: rgba(255,255,255,0.03);
+border: 1px solid rgba(255,255,255,0.08);
+border-radius: 30px;
+overflow: hidden;
+box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+padding: 10px;
+}
+
+.botpress-iframe {
+width: 100%;
+height: 580px;
+border: none;
+border-radius: 20px;
+background: transparent;
+}
+
+.accessibility-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.access-card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+padding:35px;
+border-radius:28px;
+}
+
+.listen-btn{
+margin-top:15px;
+background:#2EC4B6;
+color:black;
+border:none;
+padding:14px 24px;
+border-radius:14px;
+font-weight:700;
+cursor:pointer;
+transition: 0.3s;
+display: inline-flex;
+align-items: center;
+gap:8px;
+}
+
+.listen-btn:hover {
+background: #25a195;
+}
+
+/* Görme engelli kullanıcılar için yapay zeka seslendirme kutusu */
+.screen-reader-text-box {
+background: #0d1b2f;
+border: 1px dashed #2EC4B6;
+padding: 20px;
+border-radius: 16px;
+margin-top: 20px;
+font-size: 14px;
+color: #b8c5d4;
+line-height: 1.6;
+}
+
+.footer{
+text-align:center;
+padding:50px 20px;
+border-top:1px solid rgba(255,255,255,0.08);
+color:#8ea0b5;
+}
+
+.compliance-notice {
+font-size: 12px;
+color: #8ea0b5;
+margin-bottom: 20px;
+display: block;
+text-align: center;
+font-style: italic;
+}
+
+@media(max-width:1000px){
+.hero{
+flex-direction:column;
+}
+
+.hero h1{
+font-size:52px;
+}
+
+nav ul{
+display:none;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Career ROI AI</div>
+
+<ul>
+<li><a href="#features">Features</a></li>
+<li><a href="#calculator">Calculator</a></li>
+<li><a href="#chatbot">AI Assistant</a></li>
+<li><a href="#accessibility">Accessibility</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+<div class="badge">AI-Powered Career Investment Intelligence</div>
+
+<h1>
+Transform Education Into a <span>Data-Driven Investment</span>
+</h1>
+
+<p id="mainValueProp">
+Career ROI AI analyzes tuition cost, salary potential, automation risk, labor market demand, and career sustainability using explainable AI systems.
+</p>
+
+<div class="hero-buttons">
+<button class="primary-btn">Launch AI Analysis</button>
+<button class="secondary-btn">View Methodology</button>
+</div>
+</div>
+
+<div class="dashboard" aria-label="AI Career Dashboard showing Business Administration metrics" role="img">
+<div class="dashboard-top">
+<h2>AI Career Dashboard</h2>
+<div class="live">LIVE AI ANALYSIS</div>
+</div>
+
+<div class="metric">
+<h3>Business Administration ROI</h3>
+<div class="metric-value">178%</div>
+<div class="progress">
+<div class="progress-fill"></div>
+</div>
+</div>
+
+<div class="metric">
+<h3>Automation Risk</h3>
+<div class="metric-value">32%</div>
+</div>
+
+<div class="metric">
+<h3>Payback Period</h3>
+<div class="metric-value">3.1 Years</div>
+</div>
+</div>
+
+</section>
+
+<section id="features">
+<h2 class="section-title">AI-Powered Features</h2>
+
+<p class="section-text">
+Career ROI AI combines financial modeling, automation forecasting, explainable AI, and interactive decision-support systems into one professional platform.
+</p>
+
+<div class="features">
+
+<div class="feature-card">
+<h3>ROI Calculator</h3>
+<p>Analyze tuition investment, salary growth, and long-term career return using AI-powered financial logic.</p>
+</div>
+
+<div class="feature-card">
+<h3>AI Risk Analysis</h3>
+<p>Identify which careers are vulnerable to automation and how to future-proof your professional skills.</p>
+</div>
+
+<div class="feature-card">
+<h3>Global Insights</h3>
+<p>Compare salaries, industries, and labor market demand across different countries and economies.</p>
+</div>
+
+<div class="feature-card">
+<h3>Explainable AI</h3>
+<p>Transparent methodology, GDPR-aware design, and human-in-the-loop validation systems.</p>
+</div>
+
+</div>
+</section>
+
+<section class="calculator-section" id="calculator">
+<h2 class="section-title">Advanced Career ROI Calculator</h2>
+
+<p class="section-text">
+Generate risk-adjusted ROI analysis and AI-powered recommendations using interactive financial simulations.
+</p>
+
+<div class="calculator">
+
+<label for="degree">Degree Program</label>
+<select id="degree">
+<option>Business Administration</option>
+<option>Computer Science</option>
+<option>Accounting</option>
+<option>Marketing</option>
+</select>
+
+<label for="tuition">Tuition Cost ($)</label>
+<input type="number" id="tuition" placeholder="40000">
+
+<label for="salary">Expected Annual Salary ($)</label>
+<input type="number" id="salary" placeholder="75000">
+
+<label for="risk">Automation Risk (%)</label>
+<input type="range" id="risk" min="0" max="100" value="25" oninput="updateRisk()">
+<p id="riskText">25%</p>
+
+<button class="primary-btn" onclick="calculateROI()">Generate AI Analysis</button>
+
+<div class="result-box" id="results">
+<h3>AI Career Recommendation</h3>
+<p id="roiResult"></p>
+<p id="riskResult"></p>
+<p id="paybackResult"></p>
+<p id="aiInsight"></p>
+</div>
+
+</div>
+</section>
+
+<!-- CANLI BOTPRESS PANEL ALANI (HEM SAYFA İÇİNDE HEM DE SCRIPT SAYESİNDE SAĞ ALTTADIR) -->
+<section class="chatbot-section" id="chatbot">
+<h2 class="section-title">Interactive AI Assistant</h2>
+
+<p class="section-text">
+The AI assistant handles customer objections, explains ROI methodology, and discusses automation risks and data transparency.
+</p>
+
+<span class="compliance-notice">⚠️ Transparency Disclosure: You are interacting with an automated AI system (EU AI Act & GDPR Compliant).</span>
+
+<div class="botpress-container">
+<!-- Gövdedeki iframe alanı -->
+<iframe 
+class="botpress-iframe"
+src="https://cdn.botpress.cloud/webchat/v3.6/shareable.html?configUrl=https://files.bpcontent.cloud/2026/05/31/12/20260531125951-FM8NDTAA.json"
+title="Career ROI AI Botpress Concierge">
+</iframe>
+</div>
+</section>
+
+<section id="accessibility">
+<h2 class="section-title">Inclusive UX & Accessibility</h2>
+
+<p class="section-text">
+Career ROI AI follows accessibility-first principles aligned with WCAG 2.1 AA, GDPR, and ethical AI transparency requirements.
+</p>
+
+<div class="accessibility-grid">
+
+<div class="access-card">
+<h3 style="margin-bottom:20px;">Accessibility Control Panel</h3>
+
+<p style="margin-bottom:14px;color:#b8c5d4;line-height:1.7;">
+• High-contrast layout optimized for visually impaired users.
+</p>
+
+<!-- DEĞER ÖNERİSİNİ SESLİ OKUMA BUTONU -->
+<button class="listen-btn" onclick="speakValueProp()">🔊 Listen Value Proposition</button>
+
+<!-- KÖRLER İÇİN ÖZEL YAPAY ZEKA METNİ VE OKUMA BUTONU -->
+<div class="screen-reader-text-box">
+<strong>Yapay Zeka Ekran Okuma Metni (AI-Generated Intent-Based Text):</strong>
+<p id="aiScreenText">
+"This interface presents the Career ROI AI Platform dashboard. The layout features an institutional financial dashboard containing data cards displaying a 178% return on investment for business administration, a 32% automation risk mitigation level, and a calculated 3.1-year payback vector, establishing complete economic clarity for assistive systems."
+</p>
+</div>
+<button class="listen-btn" onclick="speakScreenText()">🔊 Listen Screen Description (AI Text)</button>
+</div>
+
+<div class="access-card">
+<h3 style="margin-bottom:20px;">AI Ethics & GDPR</h3>
+
+<p style="color:#b8c5d4;line-height:1.9;">
+Career ROI AI discloses that users interact with an AI assistant and follows transparency-first design principles. Sensitive data processing is aligned with GDPR/KVKK-aware consent logic. No persistent user tracking is applied without authorization.
+</p>
+</div>
+
+</div>
+</section>
+
+<div class="footer">
+© 2026 Career ROI AI PRO — AI-Powered Career Investment Intelligence Platform
+</div>
+
+<script>
+function updateRisk(){
+document.getElementById('riskText').innerText=
+document.getElementById('risk').value + '%';
+}
+
+function calculateROI(){
+let tuition=parseFloat(document.getElementById('tuition').value);
+let salary=parseFloat(document.getElementById('salary').value);
+let risk=parseFloat(document.getElementById('risk').value)/100;
+
+if(!tuition || !salary){
+alert('Please enter valid values!');
+return;
+}
+
+let roi=((salary*5-tuition)/tuition)*100;
+let adjusted=roi*(1-risk);
+let payback=tuition/salary;
+
+let insight='This degree demonstrates strong long-term earning potential with moderate automation exposure. AI recommends developing analytical and AI-assisted business skills.';
+
+if(risk>0.6){
+insight='This career has elevated automation exposure. AI recommends combining human-centered and analytical skills to reduce long-term replacement risk.';
+}
+
+document.getElementById('results').style.display='block';
+
+document.getElementById('roiResult').innerHTML='<strong>ROI:</strong> '+roi.toFixed(1)+'%';
+
+document.getElementById('riskResult').innerHTML='<strong>Risk-Adjusted ROI:</strong> '+adjusted.toFixed(1)+'%';
+
+document.getElementById('paybackResult').innerHTML='<strong>Estimated Payback Period:</strong> '+payback.toFixed(1)+' years';
+
+document.getElementById('aiInsight').innerHTML='<strong>AI Insight:</strong> '+insight;
+}
+
+function speakValueProp() {
+let text = document.getElementById('mainValueProp').innerText;
+let utterance = new SpeechSynthesisUtterance(text);
+utterance.lang = 'en-US';
+utterance.rate = 1.0;
+window.speechSynthesis.speak(utterance);
+}
+
+function speakScreenText() {
+let text = document.getElementById('aiScreenText').innerText;
+let utterance = new SpeechSynthesisUtterance(text);
+utterance.lang = 'en-US';
+utterance.rate = 0.95;
+window.speechSynthesis.speak(utterance);
+}
+</script>
+
+</body>
+</html>
